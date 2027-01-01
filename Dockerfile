@@ -1,4 +1,4 @@
-FROM ubuntu:26.10
+FROM ubuntu:27.04
 
 # dependencies for the script
 RUN apt-get update && \
